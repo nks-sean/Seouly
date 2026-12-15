@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --font-kr: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --color-paper: #F9F8F6;
+  --color-paper-subtle: #F2F0EB;
+  --color-surface: #FFFFFF;
+  --color-line: #E6E3DC;
+  --color-ink: #141413;
+  --color-ink-muted: #64625D;
+  --color-ink-faint: #94918A;
+  --color-persimmon: #D94832;
+  --color-persimmon-dark: #BC3A26;
+  --color-celadon: #1D7A68;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+}
+
+.font-kr {
+  font-family: var(--font-kr);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile card & button micro-interactions */
+.surface-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E6E3DC;
+  border-radius: 14px;
+}
+
+.interactive-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E6E3DC;
+  border-radius: 14px;
+  transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.interactive-card:hover {
+  transform: translateY(-1px);
+  border-color: #C8C4BA;
+  box-shadow: 0 4px 12px -4px rgba(20, 20, 19, 0.06);
+}
+
+.interactive-card:active {
+  transform: translateY(0);
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8D4CC;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B9B4AA;
+}
+
+/* Safe area padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="44" fill="#E85D4A"/>
+  <circle cx="96" cy="96" r="64" fill="#FAF8F5" fill-opacity="0.14"/>
+  <text x="96" y="114" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="78" fill="#FAF8F5">한</text>
+  <circle cx="144" cy="48" r="14" fill="#2A9D8F"/>
+</svg>
